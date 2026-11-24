@@ -1,22 +1,25 @@
 import chaloupka from "@/public/ondrejovicka_chaloupka.png"
 import hero from "@/public/hero.jpg"
 import cabin from "@/public/cabin.jpg"
+import forest1 from "@/public/galerie/forest1.jpg"
 import Image from "next/image";
 import Link from "next/link";
 import clsx from "clsx";
-import { BrushCleaning, Laugh, Leaf, MapPin, Sofa, Stars } from "lucide-react";
+import {BrushCleaning, ChevronLeft, ChevronRight, Laugh, Leaf, MapPin, Sofa, Stars } from "lucide-react";
 
 export default function Home() {
   return (
     <>
+      {/* navigace */}
       <nav className="flex flex-row items-center justify-center gap-15 bg-yellow-800 text-white font-bold text-2xl h-30 fixed w-full z-50">
-
-        <Image 
-          src={chaloupka}
-          width={120}
-          height={120}
-          alt="ondrejovicka_chaloupka.png"
-        />
+        <Link href={"/"}>
+          <Image 
+            src={chaloupka}
+            width={120}
+            height={120}
+            alt="ondrejovicka_chaloupka.png"
+          />
+        </Link>
 
         {/* vycistit pak pomoci ts */}
         <div className="flex flex-row gap-10">
@@ -24,11 +27,11 @@ export default function Home() {
             O nas
           </Link>
 
-          <Link href="">
+          <Link href="#galerie">
             Galerie
           </Link>
 
-          <Link href="">
+          <Link href="#tipy">
             Tipy
           </Link>
 
@@ -47,8 +50,9 @@ export default function Home() {
 
       </nav>
 
-      <main>
+      <main className="flex flex-col gap-15">
 
+        {/* logo a nazev stranky */}
         <section className="flex flex-row relative items-center justify-center gap-50 w-full min-h-dvh text-white">
 
           <Image
@@ -76,7 +80,8 @@ export default function Home() {
           </div>
         </section>
 
-        <section id="o-nas" className="mt-20 px-25 mb-20 text-xl">
+        {/* o nas */}
+        <section id="o-nas" className="px-25 mb-20 text-xl">
           <h2 className="text-5xl font-bold text-center">
             O nas
           </h2>
@@ -135,6 +140,82 @@ export default function Home() {
             </div>
 
           </div>
+        </section>
+
+        {/* galerie */}
+        <section id="galerie" className="px-25">
+          <h2 className="text-5xl font-bold text-center">
+            Galerie
+          </h2>
+
+          <div className="flex flex-col gap-7 h-150 bg-yellow-800 my-10 rounded-bl-3xl rounded-tr-3xl p-10 shadow-lg shadow-gray-400">
+            <div className="flex flex-row items-center justify-center">
+              <button 
+                className=" cursor-pointer text-white"
+                type="button"
+              >
+                <ChevronLeft 
+                  size={125}
+                />
+              </button>
+
+              <div className=" relative h-120 w-7/12">
+                <Image
+                  src={forest1}
+                  fill
+                  alt="nature.jpg"
+                />
+              </div>
+
+              <button 
+                className=" cursor-pointer text-white"
+                type="button"
+              >
+                <ChevronRight 
+                  size={125}
+                />
+              </button>
+            </div>
+
+            <div className=" flex gap-3 self-center">
+
+              <button 
+                className=" w-5 h-5 bg-amber-50 cursor-pointer rounded-full "
+                type="button"
+              >
+              </button>
+
+              <button 
+                className=" w-5 h-5 bg-amber-50 cursor-pointer rounded-full "
+                type="button"
+              >
+              </button>
+
+              <button 
+                className=" w-5 h-5 bg-amber-50 cursor-pointer rounded-full "
+                type="button"
+              >
+              </button>
+
+              <button 
+                className=" w-5 h-5 bg-amber-50 cursor-pointer rounded-full "
+                type="button"
+              >
+              </button>
+
+              <button 
+                className=" w-5 h-5 bg-amber-50 cursor-pointer rounded-full "
+                type="button"
+              >
+              </button>
+
+            </div>
+          </div>
+        </section>
+
+        {/* tipy */}
+        <section id="tipy">
+
         </section>
 
       </main>
