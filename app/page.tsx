@@ -1,8 +1,10 @@
 import chaloupka from "@/public/ondrejovicka_chaloupka.png"
 import hero from "@/public/hero.jpg"
+import cabin from "@/public/cabin.jpg"
 import Image from "next/image";
 import Link from "next/link";
 import clsx from "clsx";
+import { BrushCleaning, Laugh, Leaf, MapPin, Sofa, Stars } from "lucide-react";
 
 export default function Home() {
   return (
@@ -18,7 +20,7 @@ export default function Home() {
 
         {/* vycistit pak pomoci ts */}
         <div className="flex flex-row gap-10">
-          <Link href="">
+          <Link href="#o-nas">
             O nas
           </Link>
 
@@ -47,7 +49,7 @@ export default function Home() {
 
       <main>
 
-        <div className="flex flex-row relative items-center justify-center gap-50 w-full min-h-dvh text-white">
+        <section className="flex flex-row relative items-center justify-center gap-50 w-full min-h-dvh text-white">
 
           <Image
             src={hero}
@@ -72,7 +74,68 @@ export default function Home() {
               Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quod veniam iure fugiat sint amet facere, molestias excepturi voluptate ad tempore voluptatibus illo nisi aliquam. Ipsam amet ex itaque cum quo.
             </p>
           </div>
-        </div>
+        </section>
+
+        <section id="o-nas" className="mt-20 px-25 mb-20 text-xl">
+          <h2 className="text-5xl font-bold text-center">
+            O nas
+          </h2>
+
+          <div className="flex flex-row mt-20 gap-10">
+
+            <div className="flex-1 flex flex-col bg-gray-300 p-10 rounded-br-3xl rounded-tl-3xl">
+              <p className=" border-b-4 border-dashed border-b-yellow-800 pb-5">
+                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Non qui, dicta minima odio excepturi aliquid atque? Nobis totam in error. Quaerat pariatur odit consequuntur consequatur dignissimos eos ullam porro accusantium. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consectetur, voluptate mollitia at eos qui quia autem ducimus non culpa quo. Soluta ipsum sit recusandae voluptate perspiciatis obcaecati id tempore earum!
+              </p>
+              
+              <span className="text-2xl font-semibold py-5">
+                Lorem ipsum dolor:
+              </span>
+
+              <ul className=" grid grid-cols-2 gap-5">
+                <li className="flex gap-3">
+                  <Sofa />
+                  Vybaveni
+                </li>
+
+                <li className="flex gap-3">
+                 <Stars />
+                  Komfort
+                </li>
+
+                <li className="flex gap-3">
+                  <MapPin />
+                  Poloha
+                </li>
+
+                <li className="flex gap-3">
+                  <Leaf />
+                  Priroda
+                </li>
+
+                <li className="flex gap-3">
+                  <BrushCleaning />
+                  Cistota
+                </li>
+
+                <li className="flex gap-3">
+                  <Laugh />
+                  Zabava
+                </li>
+              </ul>
+            </div>
+
+            <div className="flex-1 p-5 relative">
+              <Image 
+                src={cabin}
+                alt="cabin.jpg"
+                fill
+                className=" object-cover object-center border-yellow-800 border-8 rounded-bl-3xl rounded-tr-3xl"
+              />
+            </div>
+
+          </div>
+        </section>
 
       </main>
 
