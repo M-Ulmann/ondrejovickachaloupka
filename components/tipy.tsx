@@ -8,7 +8,7 @@ import Image from "next/image";
 
 export default function Tipy(){
   return(
-    <section id="tipy" className="px-35">
+    <section id="tipy" className="px-10 md:px-20 lg:px-35">
       <h2 className="text-5xl text-center font-bold mb-15">
         Naše Tipy
       </h2>
@@ -18,11 +18,11 @@ export default function Tipy(){
           Výlety
         </h3>
 
-        <div className="grid grid-cols-3 gap-5 mb-5">
+        <div className="grid grid-cols-1 gap-5 mb-5 xl:grid-cols-3 md:grid-cols-2">
 
           <div className="flex flex-col gap-5 bg-gray-300 p-7 hover:-translate-y-2 transition rounded-tr-3xl rounded-bl-3xl shadow-[inset_0_2px_7px_rgba(0,0,0,0.35)]">
 
-            <div className="relative h-65">
+            <div className="relative h-65 max-[500px]:h-50 2xl:h-65 xl:h-50">
               <Image
                 src={mechJez}
                 fill
@@ -48,7 +48,7 @@ export default function Tipy(){
 
           <div className="flex flex-col gap-5 bg-gray-300 p-7 hover:-translate-y-2 transition rounded-tr-3xl rounded-bl-3xl shadow-[inset_0_2px_7px_rgba(0,0,0,0.35)]">
 
-            <div className="relative h-65">
+            <div className="relative h-65 max-[500px]:h-50 2xl:h-65 xl:h-50">
               <Image
                 src={muna}
                 fill
@@ -74,7 +74,7 @@ export default function Tipy(){
 
           <div className="flex flex-col gap-5 bg-gray-300 p-7 hover:-translate-y-2 transition rounded-tr-3xl rounded-bl-3xl shadow-[inset_0_2px_7px_rgba(0,0,0,0.35)]">
 
-            <div className="relative h-65">
+            <div className="relative h-65 max-[500px]:h-50 2xl:h-65 xl:h-50">
               <Image
                 src={koberstejn}
                 fill
@@ -106,11 +106,11 @@ export default function Tipy(){
           Restaurace
         </h3>
 
-        <div className="grid grid-cols-3 gap-5 mb-5">
+        <div className="grid grid-cols-1 gap-5 mb-5 xl:grid-cols-3 md:grid-cols-2">
 
           <div className="flex flex-col gap-5 bg-yellow-800 text-white p-7 hover:-translate-y-2 transition rounded-tl-3xl rounded-br-3xl shadow-[inset_0_2px_7px_rgba(0,0,0,0.35)]">
 
-            <div className="relative h-65">
+            <div className="relative h-65 max-[500px]:h-50 2xl:h-65 xl:h-50">
               <Image
                 src={rozhledna}
                 fill
@@ -136,7 +136,7 @@ export default function Tipy(){
 
           <div className="flex flex-col gap-5 bg-yellow-800 text-white p-7 hover:-translate-y-2 transition rounded-tl-3xl rounded-br-3xl shadow-[inset_0_2px_7px_rgba(0,0,0,0.35)]">
 
-            <div className="relative h-65">
+            <div className="relative h-65 max-[500px]:h-50 2xl:h-65 xl:h-50">
               <Image
                 src={zlateHory}
                 fill
@@ -162,7 +162,7 @@ export default function Tipy(){
 
           <div className="flex flex-col gap-5 bg-yellow-800 text-white p-7 hover:-translate-y-2 transition rounded-tl-3xl rounded-br-3xl shadow-[inset_0_2px_7px_rgba(0,0,0,0.35)]">
 
-            <div className="relative h-65">
+            <div className="relative h-65 max-[500px]:h-50 2xl:h-65 xl:h-50">
               <Image
                 src={kostel}
                 fill
