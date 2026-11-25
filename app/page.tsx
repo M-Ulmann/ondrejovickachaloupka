@@ -8,10 +8,11 @@ import koberstejn from "@/public/tipy/koberstejn.jpg";
 import kostel from "@/public/tipy/kostel.jpg";
 import rozhledna from "@/public/tipy/rozhledna.webp";
 import zlateHory from "@/public/tipy/zlate_hory.jpg";
+import location from "@/public/location.jpg";
 import Image from "next/image";
 import Link from "next/link";
 import clsx from "clsx";
-import {BrushCleaning, ChevronLeft, ChevronRight, Construction, Laugh, Leaf, MapPin, Sofa, Stars, Toolbox, Wrench } from "lucide-react";
+import {BrushCleaning, ChevronLeft, ChevronRight, Laugh, Leaf, MapPin, Sofa, Stars, Wrench } from "lucide-react";
 
 export default function Home() {
   return (
@@ -49,8 +50,8 @@ export default function Home() {
             Rezervace
           </Link>
 
-          <Link href="">
-            Kontakt
+          <Link href="#kontakty">
+            Kontakty
           </Link>
         </div>
 
@@ -59,7 +60,7 @@ export default function Home() {
       <main className="flex flex-col gap-15">
 
         {/* logo a nazev stranky */}
-        <section className="flex flex-row relative items-center justify-center gap-50 w-full min-h-dvh text-white">
+        <header className="flex flex-row relative items-center justify-center gap-50 w-full min-h-dvh text-white">
 
           <Image
             src={hero}
@@ -84,7 +85,7 @@ export default function Home() {
               Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quod veniam iure fugiat sint amet facere, molestias excepturi voluptate ad tempore voluptatibus illo nisi aliquam. Ipsam amet ex itaque cum quo.
             </p>
           </div>
-        </section>
+        </header>
 
         {/* o nas */}
         <section id="o-nas" className="px-25 mb-20 text-xl">
@@ -507,6 +508,45 @@ export default function Home() {
           </div>
         </section>
         
+        {/* Kontakty */}
+        <section id="kontakty" className="flex flex-row gap-10 bg-yellow-800 text-white mt-15 p-10">
+          <div className="flex-1 bg-amber-300 relative">
+            <Image
+              src={location}
+              fill
+              alt="location.jpg"
+            />
+          </div>
+
+          <div className="flex flex-col flex-1 gap-7">
+            <h2 className="text-5xl self-center font-bold tracking-widest">
+              Kontakt
+            </h2>
+
+            <h3 className="text-3xl font-bold">
+              Kde najdete chaloupku?
+            </h3>
+
+            <p className="max-w-7/12 text-xl">
+              Lorem, ipsum dolor sit amet consectetur adipisicing elit. Saepe doloremque nulla soluta sapiente ut libero corporis dolores nesciunt! Accusamus culpa obcaecati iusto dolor ab
+            </p>
+
+            <p className="max-w-7/12 text-xl">
+              Lorem ipsum, dolor sit amet consectetur adipisicing elit. Labore, sapiente facilis dolores eum tempore soluta perferendis provident asperiores praesentium quasi quibusdam id ea ullam quaerat 
+            </p>
+
+            <ul className="flex flex-col gap-4 font-bold text-xl list-disc list-inside">
+              <li>lorem ipsum dsakdm erire</li>
+              <li>Ondrejovice 17</li>
+              <li>+420 123 456 789</li>
+              <li>example.mail@gmail.com</li>
+            </ul>
+            
+            <Link href="#rezervace" className="bg-white text-yellow-800 text-2xl font-bold self-start px-7 py-2 rounded-full">
+              Rezervovat
+            </Link>
+          </div>
+        </section>
       </main>
 
     </>
