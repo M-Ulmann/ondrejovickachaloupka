@@ -11,7 +11,7 @@ import zlateHory from "@/public/tipy/zlate_hory.jpg";
 import Image from "next/image";
 import Link from "next/link";
 import clsx from "clsx";
-import {BrushCleaning, ChevronLeft, ChevronRight, Laugh, Leaf, MapPin, Sofa, Stars } from "lucide-react";
+import {BrushCleaning, ChevronLeft, ChevronRight, Construction, Laugh, Leaf, MapPin, Sofa, Stars, Toolbox, Wrench } from "lucide-react";
 
 export default function Home() {
   return (
@@ -45,7 +45,7 @@ export default function Home() {
             Cenik
           </Link>
 
-          <Link href="">
+          <Link href="#rezervace">
             Rezervace
           </Link>
 
@@ -405,12 +405,12 @@ export default function Home() {
         </section>
 
         {/* cenik */}
-        <section id="cenik" className="flex flex-col items-center px-25 mb-15">
+        <section id="cenik" className="flex flex-col items-center">
           <h2 className="text-5xl text-center font-bold mb-15">
             Cenik
           </h2>
           
-          <div className="flex flex-col items-center w-10/12 shadow-lg shadow-gray-400 rounded-bl-3xl">
+          <div className="flex flex-col items-center w-9/12 shadow-lg shadow-gray-400 rounded-bl-3xl">
 
             <div className="flex items-center bg-yellow-800 text-3xl w-full text-white p-5 rounded-tr-3xl font-bold">
               <span className="flex-3">
@@ -488,6 +488,25 @@ export default function Home() {
           </div>
         </section>
 
+        {/* Rezervace */}
+        <section id="rezervace" className="flex flex-col items-center px-25">
+          <h2 className="text-5xl font-bold mb-15">
+            Rezervace
+          </h2>
+
+          <div className="flex flex-col relative items-center justify-center w-full h-150 bg-gray-300 text-gray-500 rounded-tl-3xl rounded-br-3xl">
+            <Wrench className="absolute text-white"
+              size={200}
+            />
+            <h3 className="text-3xl z-10">
+              Online rezervace zatim nejsou v provozu
+            </h3>
+            <span className="text-2xl z-10">
+              Pro rezervaci kontaktujte nas na cislo: <span className="font-bold text-black">+420 123 456 789</span>
+            </span>
+          </div>
+        </section>
+        
       </main>
 
     </>
