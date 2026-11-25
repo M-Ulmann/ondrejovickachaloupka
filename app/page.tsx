@@ -1,4 +1,4 @@
-import chaloupka from "@/public/ondrejovicka_chaloupka.png";
+import logo from "@/public/ondrejovicka_chaloupka.png";
 import hero from "@/public/hero.jpg";
 import cabin from "@/public/cabin.jpg";
 import forest1 from "@/public/galerie/forest1.jpg";
@@ -9,6 +9,10 @@ import kostel from "@/public/tipy/kostel.jpg";
 import rozhledna from "@/public/tipy/rozhledna.webp";
 import zlateHory from "@/public/tipy/zlate_hory.jpg";
 import location from "@/public/location.jpg";
+import facebook from "@/public/ikony/facebook.png";
+import instagram from "@/public/ikony/instagram.png";
+import tiktok from "@/public/ikony/tiktok.png";
+import youtube from "@/public/ikony/youtube.png";
 import Image from "next/image";
 import Link from "next/link";
 import clsx from "clsx";
@@ -21,7 +25,7 @@ export default function Home() {
       <nav className="flex flex-row items-center justify-center gap-15 bg-yellow-800 border-b-2 border-gray-300 text-white font-bold text-2xl h-23 fixed w-full z-50">
         <Link href={"/"} className="relative w-33 h-22">
           <Image 
-            src={chaloupka}
+            src={logo}
             fill
             className=" object-cover object-center"
             alt="ondrejovicka_chaloupka.png"
@@ -70,7 +74,7 @@ export default function Home() {
           />
 
           <Image
-            src={chaloupka}
+            src={logo}
             width={400}
             height={400}
             alt="ondrejovicka_chaloupka.png"
@@ -510,7 +514,7 @@ export default function Home() {
         
         {/* Kontakty */}
         <section id="kontakty" className="flex flex-row gap-10 bg-yellow-800 text-white mt-15 p-10">
-          <div className="flex-1 bg-amber-300 relative">
+          <div className="flex-1 relative">
             <Image
               src={location}
               fill
@@ -547,6 +551,94 @@ export default function Home() {
             </Link>
           </div>
         </section>
+
+        {/* footer */}
+        <footer className="flex p-15 pt-0">
+          <div className="flex-5 relative">
+            <Image
+              src={logo}
+              fill
+              alt="ondrejovicka_chaloupka.png"
+            />
+          </div>
+
+          <div className="flex flex-10 gap-5 justify-between bg-gray-300 p-15 border-4 border-yellow-800 rounded-tr-3xl rounded-bl-3xl shadow-lg shadow-gray-400">
+            <div className="flex flex-col gap-5 flex-2">
+              <h3 className="text-3xl font-bold">
+                Menu
+              </h3>
+
+              <div className="flex flex-col gap-3 text-xl">
+                <Link href="/" className="self-start">Home</Link>
+                <Link href="#o-nas" className="self-start">O nas</Link>
+                <Link href="#galerie" className="self-start">Galerie</Link>
+                <Link href="#tipy" className="self-start">Tipy</Link>
+                <Link href="#cenik" className="self-start">Cenik</Link>
+                <Link href="#rezervace" className="self-start">Rezervace</Link>
+                <Link href="#kontakty" className="self-start">Kontakty</Link>
+              </div>
+            </div>
+
+            <div className="flex flex-col gap-5 flex-2 ">
+              <h3 className="text-3xl font-bold">
+                Kontakt
+              </h3>
+
+              <ul className="flex flex-col gap-3 text-xl">
+                <li>+420 123 456 789</li>
+                <li>+1 486 123 782</li>
+                <li>example.mail@gmail.com</li>
+              </ul>
+            </div>
+
+            <div className="flex flex-col gap-5 flex-1 text-xl">
+              <span>
+                Sledujte nas na socialnich sitich!
+              </span>
+
+              <div className="flex flex-col flex-wrap gap-y-5">
+                <div className="flex flex-row gap-5">
+                  <a href="https://www.youtube.com/" target="_blank" aria-label="YouTube">
+                    <Image
+                      src={youtube}
+                      width={50}
+                      height={50}
+                      alt="youtube.png"
+                    />
+                  </a>
+
+                  <a href="https://www.facebook.com/" target="_blank" aria-label="Facebook">
+                    <Image
+                      src={facebook}
+                      width={50}
+                      height={50}
+                      alt="facebook.png"
+                    />
+                  </a>
+                </div>
+
+                <div className="flex flex-row gap-5">
+                  <a href="https://www.instagram.com/" target="_blank" aria-label="Instagram">
+                    <Image
+                      src={instagram}
+                      width={50}
+                      height={50}
+                      alt="instagram.png"
+                    />
+                  </a>
+                  <a href="https://www.tiktok.com/" target="_blank" aria-label="TikTok">
+                    <Image
+                      src={tiktok}
+                      width={50}
+                      height={50}
+                      alt="tiktok.png"
+                    />
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </footer>
       </main>
 
     </>
