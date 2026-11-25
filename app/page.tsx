@@ -70,7 +70,7 @@ export default function Home() {
             src={hero}
             fill
             alt="hero.jpg"
-            className="object-cover object-center -z-10 brightness-50"
+            className="object-cover object-center z-0 brightness-50"
           />
 
           <Image
@@ -78,9 +78,10 @@ export default function Home() {
             width={400}
             height={400}
             alt="ondrejovicka_chaloupka.png"
+            className="z-10"
           />
 
-          <div className="flex flex-col gap-5 max-w-150">
+          <div className="flex flex-col gap-5 max-w-150 z-10">
             <h1 className="max-w-20 text-7xl font-bold leading-23 capitalize">
               Ondřejovická chaloupka
             </h1>
