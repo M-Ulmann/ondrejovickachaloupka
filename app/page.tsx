@@ -34,27 +34,27 @@ export default function Home() {
 
         {/* vycistit pak pomoci ts */}
         <div className="flex flex-row gap-10">
-          <Link href="#o-nas">
+          <Link href="#o-nas" className="hover:text-yellow-500 transition">
             O nás
           </Link>
 
-          <Link href="#galerie">
+          <Link href="#galerie" className="hover:text-yellow-500 transition">
             Galerie
           </Link>
 
-          <Link href="#tipy">
+          <Link href="#tipy" className="hover:text-yellow-500 transition">
             Tipy
           </Link>
 
-          <Link href="#cenik">
+          <Link href="#cenik" className="hover:text-yellow-500 transition">
             Ceník
           </Link>
 
-          <Link href="#rezervace">
+          <Link href="#rezervace" className="hover:text-yellow-500 transition">
             Rezervace
           </Link>
 
-          <Link href="#kontakty">
+          <Link href="#kontakty" className="hover:text-yellow-500 transition">
             Kontakty
           </Link>
         </div>
@@ -162,7 +162,7 @@ export default function Home() {
           <div className="flex flex-col gap-7 h-150 bg-yellow-800 my-10 rounded-bl-3xl rounded-tr-3xl p-10 shadow-lg shadow-gray-400">
             <div className="flex flex-row items-center justify-center">
               <button 
-                className=" cursor-pointer text-white"
+                className=" cursor-pointer text-white hover:text-yellow-500 active:text-orange-500 transition"
                 type="button"
               >
                 <ChevronLeft 
@@ -179,7 +179,7 @@ export default function Home() {
               </div>
 
               <button 
-                className=" cursor-pointer text-white"
+                className=" cursor-pointer text-white hover:text-yellow-500 active:text-orange-500 transition"
                 type="button"
               >
                 <ChevronRight 
@@ -237,7 +237,7 @@ export default function Home() {
 
             <div className="grid grid-cols-3 gap-5 mb-5">
 
-              <div className="flex flex-col gap-5 bg-gray-300 p-7 rounded-tr-3xl rounded-bl-3xl shadow-[inset_0_2px_7px_rgba(0,0,0,0.35)]">
+              <div className="flex flex-col gap-5 bg-gray-300 p-7 hover:-translate-y-2 transition rounded-tr-3xl rounded-bl-3xl shadow-[inset_0_2px_7px_rgba(0,0,0,0.35)]">
 
                 <div className="relative h-65">
                   <Image
@@ -263,7 +263,7 @@ export default function Home() {
 
               </div>
 
-              <div className="flex flex-col gap-5 bg-gray-300 p-7 rounded-tr-3xl rounded-bl-3xl shadow-[inset_0_2px_7px_rgba(0,0,0,0.35)]">
+              <div className="flex flex-col gap-5 bg-gray-300 p-7 hover:-translate-y-2 transition rounded-tr-3xl rounded-bl-3xl shadow-[inset_0_2px_7px_rgba(0,0,0,0.35)]">
 
                 <div className="relative h-65">
                   <Image
@@ -289,7 +289,7 @@ export default function Home() {
 
               </div>
 
-              <div className="flex flex-col gap-5 bg-gray-300 p-7 rounded-tr-3xl rounded-bl-3xl shadow-[inset_0_2px_7px_rgba(0,0,0,0.35)]">
+              <div className="flex flex-col gap-5 bg-gray-300 p-7 hover:-translate-y-2 transition rounded-tr-3xl rounded-bl-3xl shadow-[inset_0_2px_7px_rgba(0,0,0,0.35)]">
 
                 <div className="relative h-65">
                   <Image
@@ -325,7 +325,7 @@ export default function Home() {
 
             <div className="grid grid-cols-3 gap-5 mb-5">
 
-              <div className="flex flex-col gap-5 bg-yellow-800 text-white p-7 rounded-tl-3xl rounded-br-3xl shadow-[inset_0_2px_7px_rgba(0,0,0,0.35)]">
+              <div className="flex flex-col gap-5 bg-yellow-800 text-white p-7 hover:-translate-y-2 transition rounded-tl-3xl rounded-br-3xl shadow-[inset_0_2px_7px_rgba(0,0,0,0.35)]">
 
                 <div className="relative h-65">
                   <Image
@@ -351,7 +351,7 @@ export default function Home() {
 
               </div>
 
-              <div className="flex flex-col gap-5 bg-yellow-800 text-white p-7 rounded-tl-3xl rounded-br-3xl shadow-[inset_0_2px_7px_rgba(0,0,0,0.35)]">
+              <div className="flex flex-col gap-5 bg-yellow-800 text-white p-7 hover:-translate-y-2 transition rounded-tl-3xl rounded-br-3xl shadow-[inset_0_2px_7px_rgba(0,0,0,0.35)]">
 
                 <div className="relative h-65">
                   <Image
@@ -377,7 +377,7 @@ export default function Home() {
 
               </div>
 
-              <div className="flex flex-col gap-5 bg-yellow-800 text-white p-7 rounded-tl-3xl rounded-br-3xl shadow-[inset_0_2px_7px_rgba(0,0,0,0.35)]">
+              <div className="flex flex-col gap-5 bg-yellow-800 text-white p-7 hover:-translate-y-2 transition rounded-tl-3xl rounded-br-3xl shadow-[inset_0_2px_7px_rgba(0,0,0,0.35)]">
 
                 <div className="relative h-65">
                   <Image
@@ -546,7 +546,7 @@ export default function Home() {
               <li>example.mail@gmail.com</li>
             </ul>
             
-            <Link href="#rezervace" className="bg-white text-yellow-800 text-2xl font-bold self-start px-7 py-2 rounded-full">
+            <Link href="#rezervace" className="bg-white text-yellow-800 text-2xl font-bold self-start px-7 py-2 rounded-full hover:bg-yellow-800 hover:text-white hover:outline-4 hover:outline-white transition">
               Rezervovat
             </Link>
           </div>
@@ -569,13 +569,13 @@ export default function Home() {
               </h3>
 
               <div className="flex flex-col gap-3 text-xl">
-                <Link href="/" className="self-start">Home</Link>
-                <Link href="#o-nas" className="self-start">O nas</Link>
-                <Link href="#galerie" className="self-start">Galerie</Link>
-                <Link href="#tipy" className="self-start">Tipy</Link>
-                <Link href="#cenik" className="self-start">Cenik</Link>
-                <Link href="#rezervace" className="self-start">Rezervace</Link>
-                <Link href="#kontakty" className="self-start">Kontakty</Link>
+                <Link href="/" className="self-start hover:text-yellow-800">Home</Link>
+                <Link href="#o-nas" className="self-start hover:text-yellow-800">O nas</Link>
+                <Link href="#galerie" className="self-start hover:text-yellow-800">Galerie</Link>
+                <Link href="#tipy" className="self-start hover:text-yellow-800">Tipy</Link>
+                <Link href="#cenik" className="self-start hover:text-yellow-800">Cenik</Link>
+                <Link href="#rezervace" className="self-start hover:text-yellow-800">Rezervace</Link>
+                <Link href="#kontakty" className="self-start hover:text-yellow-800">Kontakty</Link>
               </div>
             </div>
 
@@ -604,6 +604,7 @@ export default function Home() {
                       width={50}
                       height={50}
                       alt="youtube.png"
+                      className="hover:opacity-50"
                     />
                   </a>
 
@@ -613,6 +614,7 @@ export default function Home() {
                       width={50}
                       height={50}
                       alt="facebook.png"
+                      className="hover:opacity-50 transition"
                     />
                   </a>
                 </div>
@@ -624,6 +626,7 @@ export default function Home() {
                       width={50}
                       height={50}
                       alt="instagram.png"
+                      className="hover:opacity-50 transition"
                     />
                   </a>
                   <a href="https://www.tiktok.com/" target="_blank" aria-label="TikTok">
@@ -632,6 +635,7 @@ export default function Home() {
                       width={50}
                       height={50}
                       alt="tiktok.png"
+                      className="hover:opacity-50 transition"
                     />
                   </a>
                 </div>
