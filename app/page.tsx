@@ -17,7 +17,7 @@ export default function Home() {
   return (
     <>
       {/* navigace */}
-      <nav className="flex flex-row items-center justify-center gap-15 bg-yellow-800 text-white font-bold text-2xl h-23 fixed w-full z-50">
+      <nav className="flex flex-row items-center justify-center gap-15 bg-yellow-800 border-b-2 border-gray-300 text-white font-bold text-2xl h-23 fixed w-full z-50">
         <Link href={"/"} className="relative w-33 h-22">
           <Image 
             src={chaloupka}
@@ -41,7 +41,7 @@ export default function Home() {
             Tipy
           </Link>
 
-          <Link href="">
+          <Link href="#cenik">
             Cenik
           </Link>
 
@@ -402,6 +402,90 @@ export default function Home() {
           </div>
 
 
+        </section>
+
+        {/* cenik */}
+        <section id="cenik" className="flex flex-col items-center px-25 mb-15">
+          <h2 className="text-5xl text-center font-bold mb-15">
+            Cenik
+          </h2>
+          
+          <div className="flex flex-col items-center w-10/12 shadow-lg shadow-gray-400 rounded-bl-3xl">
+
+            <div className="flex items-center bg-yellow-800 text-3xl w-full text-white p-5 rounded-tr-3xl font-bold">
+              <span className="flex-3">
+                Noci
+              </span>
+
+              <span className="flex-5">
+                Osoba
+              </span>
+
+              <span className="flex-1">
+                Cena
+              </span>
+            </div>
+
+            <div className="flex flex-col gap-10 bg-gray-300 w-full p-5 text-xl rounded-bl-3xl">
+              <div className="flex items-center border-b-2 border-b-yellow-800 border-dotted pb-2">
+                <span className="flex-3">
+                  1 noc
+                </span>
+
+                <span className="flex-5">
+                  Dospely
+                </span>
+
+                <span className="flex-1">
+                  1 000 Kc
+                </span>
+
+              </div>
+
+              <div className="flex items-center border-b-2 border-b-yellow-800 border-dotted pb-2">
+                <span className="flex-3">
+                  2 noci
+                </span>
+
+                <span className="flex-5">
+                 Dospely
+                </span>
+
+                <span className="flex-1">
+                 1 950 Kc
+                </span>
+              </div>
+
+              <div className="flex items-center border-b-2 border-b-yellow-800 border-dotted pb-2">
+                <span className="flex-3">
+                  3 noci
+                </span>
+
+                <span className="flex-5">
+                  Dospely
+                </span>
+
+                <span className="flex-1">
+                  2 850 Kc
+                </span>
+              </div>
+
+              <div className="flex items-center border-b-2 border-b-yellow-800 border-dotted pb-2">
+                <span className="flex-3">
+                  1 noc
+                </span>
+
+                <span className="flex-5">
+                  Dite
+                </span>
+
+                <span className="flex-1">
+                  Zdarma
+                </span>
+              </div>
+            </div>
+
+          </div>
         </section>
 
       </main>
