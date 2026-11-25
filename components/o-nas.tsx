@@ -4,12 +4,12 @@ import cabin from "@/public/cabin.jpg";
 
 export default function ONas(){
   return(
-    <section id="o-nas" className="px-25 mb-20 text-xl">
-      <h2 className="text-5xl font-bold text-center">
+    <section id="o-nas" className="px-5 mb-20 text-xl md:px-25">
+      <h2 className="text-5xl font-bold text-center lg:">
         O nás
       </h2>
 
-      <div className="flex flex-row mt-20 gap-10">
+      <div className="flex flex-col mt-20 gap-10 xl:flex-row ">
 
         <div className="flex-1 flex flex-col bg-gray-300 p-10 rounded-br-3xl rounded-tl-3xl">
           <p className=" border-b-4 border-dashed border-b-yellow-800 pb-5">
@@ -20,7 +20,7 @@ export default function ONas(){
             Lorem ipsum dolor:
           </span>
 
-          <ul className=" grid grid-cols-2 gap-5">
+          <ul className="grid grid-cols-1 gap-5 sm:grid-cols-2">
             <li className="flex gap-3">
               <Sofa />
               Vybavení
@@ -53,7 +53,7 @@ export default function ONas(){
           </ul>
         </div>
 
-        <div className="flex-1 p-5 relative">
+        <div className="h-80 p-5 relative xl:flex-1 xl:h-auto lg:h-125 md:h-100">
           <Image 
             src={cabin}
             alt="cabin.jpg"
