@@ -35,7 +35,7 @@ export default function Home() {
         {/* vycistit pak pomoci ts */}
         <div className="flex flex-row gap-10">
           <Link href="#o-nas">
-            O nas
+            O nás
           </Link>
 
           <Link href="#galerie">
@@ -47,7 +47,7 @@ export default function Home() {
           </Link>
 
           <Link href="#cenik">
-            Cenik
+            Ceník
           </Link>
 
           <Link href="#rezervace">
@@ -81,8 +81,8 @@ export default function Home() {
           />
 
           <div className="flex flex-col gap-5 max-w-150">
-            <h1 className="max-w-20 text-7xl font-bold leading-23">
-              Ondrejovicka Chaloupka
+            <h1 className="max-w-20 text-7xl font-bold leading-23 capitalize">
+              Ondřejovická chaloupka
             </h1>
 
             <p className="text-2xl tracking-wider">
@@ -94,7 +94,7 @@ export default function Home() {
         {/* o nas */}
         <section id="o-nas" className="px-25 mb-20 text-xl">
           <h2 className="text-5xl font-bold text-center">
-            O nas
+            O nás
           </h2>
 
           <div className="flex flex-row mt-20 gap-10">
@@ -111,7 +111,7 @@ export default function Home() {
               <ul className=" grid grid-cols-2 gap-5">
                 <li className="flex gap-3">
                   <Sofa />
-                  Vybaveni
+                  Vybavení
                 </li>
 
                 <li className="flex gap-3">
@@ -126,17 +126,17 @@ export default function Home() {
 
                 <li className="flex gap-3">
                   <Leaf />
-                  Priroda
+                  Příroda
                 </li>
 
                 <li className="flex gap-3">
                   <BrushCleaning />
-                  Cistota
+                  Čistota
                 </li>
 
                 <li className="flex gap-3">
                   <Laugh />
-                  Zabava
+                  Zábava
                 </li>
               </ul>
             </div>
@@ -227,12 +227,12 @@ export default function Home() {
         {/* tipy */}
         <section id="tipy" className="px-35">
           <h2 className="text-5xl text-center font-bold mb-15">
-            Nase Tipy
+            Naše Tipy
           </h2>
 
           <div className="mb-20">
             <h3 className="text-3xl font-bold mb-10">
-              Vylety
+              Výlety
             </h3>
 
             <div className="grid grid-cols-3 gap-5 mb-5">
@@ -249,7 +249,7 @@ export default function Home() {
                 </div>
 
                 <h4 className="text-xl font-bold">
-                  Mechova jezirka na Rejvizu
+                  Mechová jezírka na Rejvízu
                 </h4>
 
                 <p>
@@ -258,7 +258,7 @@ export default function Home() {
                 </p>
 
                 <div className="flex justify-between text-xl mt-auto">
-                  vzdalenost: <span className="font-bold tracking-wider">5.6 km</span>
+                  Vzdálenost: <span className="font-bold tracking-wider">5.6 km</span>
                 </div>
 
               </div>
@@ -275,7 +275,7 @@ export default function Home() {
                 </div>
 
                 <h4 className="text-xl font-bold">
-                  MUNA byvaly vojensky areal
+                  MUNA bývalý vojenský areál
                 </h4>
 
                 <p>
@@ -284,7 +284,7 @@ export default function Home() {
                 </p>
 
                 <div className="flex justify-between text-xl mt-auto">
-                  vzdalenost: <span className="font-bold tracking-wider">683 m</span>
+                  Vzdálenost: <span className="font-bold tracking-wider">683 m</span>
                 </div>
 
               </div>
@@ -301,7 +301,7 @@ export default function Home() {
                 </div>
 
                 <h4 className="text-xl font-bold">
-                  Zricenina hradu Koberstejn
+                  Zřícenina hradu Koberštejn
                 </h4>
 
                 <p>
@@ -310,7 +310,7 @@ export default function Home() {
                 </p>
 
                 <div className="flex justify-between text-xl mt-auto">
-                  vzdalenost: <span className="font-bold tracking-wider">3.3 km</span>
+                  Vzdálenost: <span className="font-bold tracking-wider">3.3 km</span>
                 </div>
 
               </div>
@@ -337,7 +337,7 @@ export default function Home() {
                 </div>
 
                 <h4 className="text-xl font-bold">
-                  Rozhledna na Biskupske kupe
+                  Rozhledna na Biskupské kupě
                 </h4>
 
                 <p>
@@ -346,7 +346,7 @@ export default function Home() {
                 </p>
 
                 <div className="flex justify-between text-xl mt-auto">
-                  vzdalenost: <span className="font-bold tracking-wider">5.6 km</span>
+                  Vzdálenost: <span className="font-bold tracking-wider">5.6 km</span>
                 </div>
 
               </div>
@@ -363,7 +363,7 @@ export default function Home() {
                 </div>
 
                 <h4 className="text-xl font-bold">
-                  Zlate hory
+                  Zlaté hory
                 </h4>
 
                 <p>
@@ -372,7 +372,7 @@ export default function Home() {
                 </p>
 
                 <div className="flex justify-between text-xl mt-auto">
-                  vzdalenost: <span className="font-bold tracking-wider">5.6 km</span>
+                  Vzdálenost: <span className="font-bold tracking-wider">5.6 km</span>
                 </div>
 
               </div>
@@ -398,7 +398,7 @@ export default function Home() {
                 </p>
 
                 <div className="flex justify-between text-xl mt-auto">
-                  vzdalenost: <span className="font-bold tracking-wider">3.3 km</span>
+                  Vzdálenost: <span className="font-bold tracking-wider">3.3 km</span>
                 </div>
 
               </div>
@@ -412,7 +412,7 @@ export default function Home() {
         {/* cenik */}
         <section id="cenik" className="flex flex-col items-center">
           <h2 className="text-5xl text-center font-bold mb-15">
-            Cenik
+            Ceník
           </h2>
           
           <div className="flex flex-col items-center w-9/12 shadow-lg shadow-gray-400 rounded-bl-3xl">
@@ -438,11 +438,11 @@ export default function Home() {
                 </span>
 
                 <span className="flex-5">
-                  Dospely
+                  Dospělý
                 </span>
 
                 <span className="flex-1">
-                  1 000 Kc
+                  1 000 Kč
                 </span>
 
               </div>
@@ -453,11 +453,11 @@ export default function Home() {
                 </span>
 
                 <span className="flex-5">
-                 Dospely
+                  Dospělý
                 </span>
 
                 <span className="flex-1">
-                 1 950 Kc
+                 1 950 Kč
                 </span>
               </div>
 
@@ -467,11 +467,11 @@ export default function Home() {
                 </span>
 
                 <span className="flex-5">
-                  Dospely
+                  Dospělý
                 </span>
 
                 <span className="flex-1">
-                  2 850 Kc
+                  2 850 Kč
                 </span>
               </div>
 
@@ -481,7 +481,7 @@ export default function Home() {
                 </span>
 
                 <span className="flex-5">
-                  Dite
+                  Dítě
                 </span>
 
                 <span className="flex-1">
@@ -504,10 +504,10 @@ export default function Home() {
               size={200}
             />
             <h3 className="text-3xl z-10">
-              Online rezervace zatim nejsou v provozu
+              Online rezervace zatím nejsou v provozu
             </h3>
             <span className="text-2xl z-10">
-              Pro rezervaci kontaktujte nas na cislo: <span className="font-bold text-black">+420 123 456 789</span>
+              Pro rezervaci kontaktujte nás na číslo: <span className="font-bold text-black">+420 123 456 789</span>
             </span>
           </div>
         </section>
@@ -541,7 +541,7 @@ export default function Home() {
 
             <ul className="flex flex-col gap-4 font-bold text-xl list-disc list-inside">
               <li>lorem ipsum dsakdm erire</li>
-              <li>Ondrejovice 17</li>
+              <li>Ondřejovice 17</li>
               <li>+420 123 456 789</li>
               <li>example.mail@gmail.com</li>
             </ul>
