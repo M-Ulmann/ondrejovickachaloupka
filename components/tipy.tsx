@@ -46,7 +46,7 @@ export default function Tipy(){
               <Image
                 src="/tipy/muna.jpg"
                 fill
-                alt="mechova_jezirka.jpg"
+                alt="muna.jpg"
                 className="rounded-tr-2xl rounded-bl-2xl"
               />
             </div>
@@ -72,7 +72,7 @@ export default function Tipy(){
               <Image
                 src="/tipy/koberstejn.jpg"
                 fill
-                alt="mechova_jezirka.jpg"
+                alt="koberstejn.jpg"
                 className="rounded-tr-2xl rounded-bl-2xl"
               />
             </div>
@@ -108,7 +108,7 @@ export default function Tipy(){
               <Image
                 src="/tipy/rozhledna.webp"
                 fill
-                alt="mechova_jezirka.jpg"
+                alt="rozhledna.jpg"
                 className="rounded-tl-2xl rounded-br-2xl"
               />
             </div>
@@ -134,7 +134,7 @@ export default function Tipy(){
               <Image
                 src="/tipy/zlate_hory.jpg"
                 fill
-                alt="mechova_jezirka.jpg"
+                alt="zlate_hory.jpg"
                 className="rounded-tl-2xl rounded-br-2xl"
               />
             </div>
@@ -160,7 +160,7 @@ export default function Tipy(){
               <Image
                 src="/tipy/kostel.jpg"
                 fill
-                alt="mechova_jezirka.jpg"
+                alt="kostel_jiri.jpg"
                 className="rounded-tl-2xl rounded-br-2xl"
               />
             </div>
