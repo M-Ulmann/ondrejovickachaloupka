@@ -9,7 +9,7 @@ import Link from "next/link";
 export default function Footer(){
   return(
     <footer className="flex flex-col p-5 pt-0 lg:p-15 lg:pt-0 lg:flex-row">
-      <div className="relative self-center w-100 h-100 mt-5 order-2 lg:flex-7 xl:flex-4 lg:order-1 lg:mt-0">
+      <div className="relative self-center w-80 h-80 sm:w-100 sm:h-100 mt-5 order-2 lg:flex-7 xl:flex-4 lg:order-1 lg:mt-0">
         <Image
           src={logo}
           fill
