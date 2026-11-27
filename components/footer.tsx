@@ -8,8 +8,8 @@ import Link from "next/link";
 
 export default function Footer(){
   return(
-    <footer className="flex p-15 pt-0">
-      <div className="flex-5 relative">
+    <footer className="flex flex-col p-5 pt-0 lg:p-15 lg:pt-0 lg:flex-row">
+      <div className="relative self-center w-100 h-100 mt-5 order-2 lg:flex-7 xl:flex-4 lg:order-1 lg:mt-0">
         <Image
           src={logo}
           fill
@@ -17,7 +17,7 @@ export default function Footer(){
         />
       </div>
 
-      <div className="flex flex-10 gap-5 justify-between bg-gray-300 p-15 border-4 border-yellow-800 rounded-tr-3xl rounded-bl-3xl shadow-lg shadow-gray-400">
+      <div className="flex flex-wrap flex-10 gap-10 justify-between order-1 bg-gray-300 p-5 border-4 border-yellow-800 rounded-tr-3xl rounded-bl-3xl shadow-lg shadow-gray-400 lg:order-2 sm:p-15">
         <div className="flex flex-col gap-5 flex-2">
           <h3 className="text-3xl font-bold">
             Menu
