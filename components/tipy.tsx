@@ -1,9 +1,3 @@
-import mechJez from "@/public/tipy/mechova_jezirka.jpg";
-import muna from "@/public/tipy/muna.jpg";
-import koberstejn from "@/public/tipy/koberstejn.jpg";
-import kostel from "@/public/tipy/kostel.jpg";
-import rozhledna from "@/public/tipy/rozhledna.webp";
-import zlateHory from "@/public/tipy/zlate_hory.jpg";
 import Image from "next/image";
 
 export default function Tipy(){
@@ -24,7 +18,7 @@ export default function Tipy(){
 
             <div className="relative h-65 max-[500px]:h-50 2xl:h-65 xl:h-50">
               <Image
-                src={mechJez}
+                src="/tipy/mechova_jezirka.jpg"
                 fill
                 alt="mechova_jezirka.jpg"
                 className="rounded-tr-2xl rounded-bl-2xl"
@@ -50,7 +44,7 @@ export default function Tipy(){
 
             <div className="relative h-65 max-[500px]:h-50 2xl:h-65 xl:h-50">
               <Image
-                src={muna}
+                src="/tipy/muna.jpg"
                 fill
                 alt="mechova_jezirka.jpg"
                 className="rounded-tr-2xl rounded-bl-2xl"
@@ -76,7 +70,7 @@ export default function Tipy(){
 
             <div className="relative h-65 max-[500px]:h-50 2xl:h-65 xl:h-50">
               <Image
-                src={koberstejn}
+                src="/tipy/koberstejn.jpg"
                 fill
                 alt="mechova_jezirka.jpg"
                 className="rounded-tr-2xl rounded-bl-2xl"
@@ -112,7 +106,7 @@ export default function Tipy(){
 
             <div className="relative h-65 max-[500px]:h-50 2xl:h-65 xl:h-50">
               <Image
-                src={rozhledna}
+                src="/tipy/rozhledna.webp"
                 fill
                 alt="mechova_jezirka.jpg"
                 className="rounded-tl-2xl rounded-br-2xl"
@@ -138,7 +132,7 @@ export default function Tipy(){
 
             <div className="relative h-65 max-[500px]:h-50 2xl:h-65 xl:h-50">
               <Image
-                src={zlateHory}
+                src="/tipy/zlate_hory.jpg"
                 fill
                 alt="mechova_jezirka.jpg"
                 className="rounded-tl-2xl rounded-br-2xl"
@@ -164,7 +158,7 @@ export default function Tipy(){
 
             <div className="relative h-65 max-[500px]:h-50 2xl:h-65 xl:h-50">
               <Image
-                src={kostel}
+                src="/tipy/kostel.jpg"
                 fill
                 alt="mechova_jezirka.jpg"
                 className="rounded-tl-2xl rounded-br-2xl"
