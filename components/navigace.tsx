@@ -7,8 +7,8 @@ export default function Navigace({isOpen} : {
   isOpen: boolean
 }){
   return(
-    <nav className={clsx(" w-6/12 h-full gap-20 opacity-95 py-3 text-2xl flex-col items-center sm:flex-row sm:items-center sm:justify-center sm:flex sm:py-0 sm:px-5 lg:gap-15 bg-yellow-800 sm:border-b-2 sm:border-gray-300 text-white font-bold sm:text-lg md:text-2xl sm:h-23 fixed sm:w-full z-20",
-      isOpen ? "flex" : "hidden"
+    <nav className={clsx(" w-6/12 h-full gap-20 py-3 text-2xl flex-col items-center sm:flex-row sm:items-center sm:justify-center sm:flex sm:py-0 sm:px-5 lg:gap-15 bg-yellow-800 sm:border-b-2 sm:border-gray-300 text-white font-bold sm:text-lg md:text-2xl sm:h-23 fixed sm:w-full z-20",
+      isOpen ? "flex opacity-95" : "hidden"
     )}>
       <Link href={"/"} className="relative w-11/12 h-50 sm:w-33 sm:h-22">
         <Image 
