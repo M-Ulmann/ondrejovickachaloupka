@@ -158,7 +158,7 @@ export default function Tipy(){
 
             <div className="relative h-65 max-[500px]:h-50 2xl:h-65 xl:h-50">
               <Image
-                src="/tipy/kostel.jpg"
+                src="/tipy/kostel_jiri.jpg"
                 fill
                 alt="kostel_jiri.jpg"
                 className="rounded-tl-2xl rounded-br-2xl"
