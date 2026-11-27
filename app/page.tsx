@@ -1,4 +1,5 @@
-import clsx from "clsx";
+"use client"
+
 import Navigace from "@/components/navigace";
 import Header from "@/components/header";
 import ONas from "@/components/o-nas";
@@ -8,12 +9,32 @@ import Cenik from "@/components/cenik";
 import Rezervace from "@/components/rezervace";
 import Kontakty from "@/components/kontakty";
 import Footer from "@/components/footer";
+import { Menu } from "lucide-react";
+import { useState } from "react";
+import clsx from "clsx";
 
 export default function Home() {
+
+  const [isOpen, setIsOpen] = useState(false);
+
   return (
     <>
       {/* navigace */}
-      <Navigace/>
+      <Navigace
+        isOpen={isOpen}
+      />
+
+      {/* tlacitko pro otevreni navigace */}
+      <button className={clsx("cursor-pointer fixed inline p-1.5 bg-white z-30 sm:hidden right-5 top-5 rounded-2xl outline-3 outline-black",
+        isOpen ? "rotate-90" : "rotate-0"
+      )}
+        type="button"
+        onClick={() => {
+          setIsOpen(!isOpen);
+        }}
+      >
+        <Menu size={50} />
+      </button>
 
       <main className="flex flex-col gap-15">
 

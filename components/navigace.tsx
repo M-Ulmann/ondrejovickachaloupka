@@ -1,11 +1,16 @@
 import Link from "next/link"
 import Image from "next/image"
 import logo from "@/public/ondrejovicka_chaloupka.png";
+import clsx from "clsx";
 
-export default function Navigace(){
+export default function Navigace({isOpen} : {
+  isOpen: boolean
+}){
   return(
-    <nav className="flex flex-row items-center justify-center sm:px-5 sm:gap-5 lg:gap-15 bg-yellow-800 border-b-2 border-gray-300 text-white font-bold sm:text-lg md:text-2xl h-23 fixed w-full z-50">
-      <Link href={"/"} className="relative w-33 h-22">
+    <nav className={clsx(" w-6/12 h-full gap-20 opacity-95 py-3 text-2xl flex-col items-center sm:flex-row sm:items-center sm:justify-center sm:flex sm:py-0 sm:px-5 lg:gap-15 bg-yellow-800 sm:border-b-2 sm:border-gray-300 text-white font-bold sm:text-lg md:text-2xl sm:h-23 fixed sm:w-full z-20",
+      isOpen ? "flex" : "hidden"
+    )}>
+      <Link href={"/"} className="relative w-11/12 h-50 sm:w-33 sm:h-22">
         <Image 
           src={logo}
           fill
@@ -15,7 +20,7 @@ export default function Navigace(){
       </Link>
 
       {/* vycistit pak pomoci ts */}
-      <div className="flex flex-row sm:gap-5 lg:gap-10">
+      <div className="flex flex-col gap-10 sm:flex-row sm:gap-5 lg:gap-10">
         <Link href="#o-nas" className="hover:text-yellow-500 whitespace-nowrap transition">
           O nás
         </Link>
