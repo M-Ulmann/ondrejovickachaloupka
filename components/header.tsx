@@ -10,7 +10,7 @@ export default function Header(){
         src={hero}
         fill
         alt="hero.jpg"
-        className="object-cover object-center z-0 brightness-50"
+        className="object-cover object-center z-0 brightness-65"
       />
 
       <div className="relative min-h-65 min-w-65 xl:h-100 xl:w-100 lg:min-w-75 lg:min-h-75 md:min-w-65 md:min-h-65">
